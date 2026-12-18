@@ -3,13 +3,13 @@
 
 
 Web Authorization Protocol                                      E. Smith
-Internet-Draft                                           2 November 2026
+Internet-Draft                                          18 December 2026
 Intended status: Standards Track                                        
-Expires: 6 May 2027
+Expires: 21 June 2027
 
 
     OAuth Authorization Server Metadata Parameter for Requiring DPoP
-          draft-emelia-oauth-as-metadata-dpop-required-latest
+           draft-ietf-oauth-as-metadata-dpop-required-latest
 
 Abstract
 
@@ -27,11 +27,10 @@ About This Document
    This note is to be removed before publishing as an RFC.
 
    The latest revision of this draft can be found at
-   https://drafts.thisismissem.social/draft-emelia-oauth-as-metadata-
-   dpop-required/draft-emelia-oauth-as-metadata-dpop-required.html.
-   Status information for this document may be found at
-   https://datatracker.ietf.org/doc/draft-emelia-oauth-as-metadata-dpop-
-   required/.
+   https://drafts.oauth.net/draft-ietf-oauth-as-metadata-dpop-required/
+   draft-ietf-oauth-as-metadata-dpop-required.html.  Status information
+   for this document may be found at https://datatracker.ietf.org/doc/
+   draft-ietf-oauth-as-metadata-dpop-required/.
 
    Discussion of this document takes place on the Web Authorization
    Protocol Working Group mailing list (mailto:oauth@ietf.org), which is
@@ -39,7 +38,7 @@ About This Document
    Subscribe at https://www.ietf.org/mailman/listinfo/oauth/.
 
    Source for this draft and an issue tracker can be found at
-   https://github.com/ThisIsMissEm/draft-emelia-oauth-as-metadata-dpop-
+   https://github.com/oauth-wg/draft-ietf-oauth-as-metadata-dpop-
    required.
 
 Status of This Memo
@@ -57,7 +56,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 6 May 2027.
+   This Internet-Draft will expire on 21 June 2027.
 
 Copyright Notice
 
