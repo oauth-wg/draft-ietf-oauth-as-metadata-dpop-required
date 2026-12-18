@@ -3,7 +3,7 @@ title: "OAuth Authorization Server Metadata Parameter for Requiring DPoP"
 abbrev: "AS Metadata for requiring DPoP"
 category: std
 
-docname: draft-emelia-oauth-as-metadata-dpop-required-latest
+docname: draft-ietf-oauth-as-metadata-dpop-required-latest
 submissiontype: IETF
 number:
 date:
@@ -17,8 +17,8 @@ venue:
   group: "Web Authorization Protocol"
   type: "Working Group"
   mail: "oauth@ietf.org"
-  github: "ThisIsMissEm/draft-emelia-oauth-as-metadata-dpop-required"
-  latest: "https://drafts.thisismissem.social/draft-emelia-oauth-as-metadata-dpop-required/draft-emelia-oauth-as-metadata-dpop-required.html"
+  github: "oauth-wg/draft-ietf-oauth-as-metadata-dpop-required"
+  latest: "https://drafts.oauth.net/draft-ietf-oauth-as-metadata-dpop-required/draft-ietf-oauth-as-metadata-dpop-required.html"
 
 author:
   - fullname: Emelia Smith
