@@ -2,12 +2,13 @@
 
 # OAuth Authorization Server Metadata Parameter for Requiring DPoP
 
-This is the working area for the individual Internet-Draft, "OAuth Authorization Server Metadata Parameter for Requiring DPoP".
+This is the working area for the IETF [OAUTH Working Group](https://datatracker.ietf.org/group/oauth/documents/) Internet-Draft, "OAuth Authorization Server Metadata Parameter for Requiring DPoP".
 
-- [Editor's Copy](https://thisismissem.github.io/draft-emelia-oauth-as-metadata-dpop-required/#go.draft-emelia-oauth-as-metadata-dpop-required.html)
-- [Datatracker Page](https://datatracker.ietf.org/doc/draft-emelia-oauth-as-metadata-dpop-required)
-- [Individual Draft](https://datatracker.ietf.org/doc/html/draft-emelia-oauth-as-metadata-dpop-required)
-- [Compare Editor's Copy to Individual Draft](https://thisismissem.github.io/draft-emelia-oauth-as-metadata-dpop-required/#go.draft-emelia-oauth-as-metadata-dpop-required.diff)
+* [Editor's Copy](https://thisismissem.github.io/draft-emelia-oauth-as-metadata-dpop-required/#go.draft-ietf-oauth-as-metadata-dpop-required.html)
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-oauth-as-metadata-dpop-required)
+* [Working Group Draft](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-as-metadata-dpop-required)
+* [Compare Editor's Copy to Working Group Draft](https://thisismissem.github.io/draft-emelia-oauth-as-metadata-dpop-required/#go.draft-ietf-oauth-as-metadata-dpop-required.diff)
+
 
 ## Contributing
 
@@ -25,5 +26,6 @@ Formatted text and HTML versions of the draft can be built using `make`.
 $ make
 ```
 
-Command line usage requires that you have the necessary software installed. See
+Command line usage requires that you have the necessary software installed.  See
 [the instructions](https://github.com/martinthomson/i-d-template/blob/main/doc/SETUP.md).
+
