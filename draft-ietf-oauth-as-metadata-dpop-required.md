@@ -68,6 +68,8 @@ If the metadata parameter `dpop_bound_access_tokens_required` is `true`:
 - the client MUST include a DPoP proof in token requests ({{Section 5 of RFC9449}}).
 - if the client uses pushed authorization requests {{RFC9126}}, including when the authorization server requires them (`require_pushed_authorization_requests`, {{Section 5 of RFC9126}}), the client MUST bind them to a DPoP key ({{Section 10.1 of RFC9449}}), and the authorization server MUST reject pushed authorization requests that are not bound to a DPoP key.
 
+When the value is `true`, the authorization server MUST reject a refresh token request if the token request that created the grant did not include a DPoP proof, by returning `invalid_grant`. This applies even if the refresh request includes a valid DPoP proof. If the authorization server does not know whether the grant was created with DPoP binding, then it MUST treat the grant as having been created without DPoP binding.
+
 A client that does not support DPoP SHOULD NOT initiate an authorization request with an authorization server that advertises a value of `true`.
 
 This metadata parameter applies to all clients of the authorization server. A requirement that a specific client always uses DPoP is instead expressed using the `dpop_bound_access_tokens` client metadata parameter ({{Section 5.2 of RFC9449}}).
@@ -96,6 +98,8 @@ The following is a non-normative example of authorization server metadata that i
 The security considerations of {{RFC9449}} apply to this specification.
 
 The `dpop_bound_access_tokens_required` parameter informs clients of the authorization server's requirements; it does not enforce them. Requests from clients that ignore or do not retrieve the authorization server metadata are rejected by the authorization server, as described in {{authorization-server-metadata}}.
+
+RFC 9449 does not specify authorization server behavior when a refresh token from a grant that was created without DPoP is presented with a valid DPoP proof. Without the requirement in {{authorization-server-metadata}}, an attacker who stole such a refresh token could bind it to the attacker's key.
 
 A DPoP-bound access token only provides protection against token replay if the resource server verifies the binding. An attacker that obtains a DPoP-bound access token may attempt to present it using the Bearer authentication scheme to a resource server that does not verify the `cnf` claim of the access token. Resource servers that support both the Bearer and DPoP authentication schemes need to reject DPoP-bound access tokens presented using the Bearer authentication scheme, as described in Section 7.2 of {{RFC9449}}. This specification does not change those requirements.
 
